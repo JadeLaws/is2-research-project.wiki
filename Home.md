@@ -20,9 +20,9 @@ Topic Potentials & New Developments:
 [Zubi Advertising](http://zubiad.com/)  
 
 Code & Documentation:  
-*[Color Palette Generator](http://www.colorhunter.com/)  
-*[How to Build a Responsive Thumbnail Gallery](http://designshack.net/articles/css/how-to-build-a-responsive-thumbnail-gallery/)  
-*[Responsive Web Design Patterns](https://bradfrost.github.io/this-is-responsive/patterns.html)  
+[Color Palette Generator](http://www.colorhunter.com/)  
+[How to Build a Responsive Thumbnail Gallery](http://designshack.net/articles/css/how-to-build-a-responsive-thumbnail-gallery/)  
+[Responsive Web Design Patterns](https://bradfrost.github.io/this-is-responsive/patterns.html)  
 
 Research Insights:  
 Design patterns are restrictive, and while they are wonderful guidelines, it would seem that they have become outdated. Design patterns are a common part of the world of design but the trend of breaking them has grown in recent years in response to the limitations of them when they are applied to today’s technology. The breaking of design patterns has awakened new and inventive methods of design never seen before. 
