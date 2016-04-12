@@ -25,4 +25,6 @@ Code & Documentation:
 [Responsive Web Design Patterns](https://bradfrost.github.io/this-is-responsive/patterns.html)  
 
 Research Insights:  
+“A pattern — whether in architecture, Web design or another field — always has two components: first, it describes a common problem; secondly, it offers a standard solution to that problem.”- Rian van der Merwe ([Smashing Magazine](https://www.smashingmagazine.com/2012/06/design-patterns-when-breaking-rules-ok/))  
+  
 Design patterns are restrictive, and while they are wonderful guidelines, it would seem that they have become outdated. Design patterns are a common part of the world of design but the trend of breaking them has grown in recent years in response to the limitations of them when they are applied to today’s technology. The breaking of design patterns has awakened new and inventive methods of design never seen before. 
